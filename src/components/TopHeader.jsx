@@ -2,7 +2,7 @@ import { Link, useNavigate } from "react-router-dom"
 import { IoMdSearch } from "react-icons/io";
 import { FaShoppingCart } from "react-icons/fa";
 import { useContext, useState } from "react";
-import { CartContext } from "../context/cartContext";
+import { CartContext } from "../context/CartContext";
 
 const TopHeader = () => {
 

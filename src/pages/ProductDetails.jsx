@@ -2,7 +2,7 @@
 import { useParams } from "react-router-dom";
 import ProductSlider from "../components/ProductSlider";
 import { useEffect, useState, useContext } from "react";
-import {CartContext} from "../context/cartContext";
+import {CartContext} from "../context/CartContext";
 
 const ProductDetails = () => {
   const { id } = useParams();

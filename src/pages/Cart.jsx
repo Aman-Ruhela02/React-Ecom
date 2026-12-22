@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { CartContext } from "../context/cartContext";
+import { CartContext } from "../context/CartContext";
 import { RiDeleteBin6Line } from "react-icons/ri";
 
 const Cart = () => {
