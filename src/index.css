@@ -1,0 +1,50 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alien+Block&family=Comic+Relief:wght@400;700&family=Cookie&family=Fredoka:wght@300..700&family=Homemade+Apple&family=Indie+Flower&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Poppins:wght@500&family=Shadows+Into+Light&family=Style+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alien+Block&family=Comic+Relief:wght@400;700&family=Cookie&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fredoka:wght@300..700&family=Homemade+Apple&family=Indie+Flower&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Poppins:wght@500&family=Shadows+Into+Light&family=Style+Script&display=swap');
+@import "tailwindcss";
+/* font-family: "Inter", sans-serif; */
+ /* font-family: "DM Sans", sans-serif; */
+
+*{
+  /* padding: 0;
+  margin: 0; */
+  box-sizing: border-box;
+ 
+}
+
+:root {
+  --main_color : #0090f0;
+  --p_color : #7b7b7b;
+  --bg_color : #f3f3f3;
+  --white_color : #fff;
+  --color_heading : #253237;
+  --border_color : #d6d6d6d5; 
+}
+
+body {
+  background: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+h1,h2,h3,h4,h5 {
+  color: var(--main_color);
+ font-family: "DM Sans", sans-serif;
+}
+
+/* span {
+  color: var(--main_color)
+} */
+
+p{
+  color: var(--p_color);
+}
+
+input, button,area,textarea{
+  border: none;
+  outline: none;
+}
+
+a{
+  text-decoration: none;
+  color: var(--color_heading);
+}
